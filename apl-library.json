@@ -1,0 +1,20 @@
+{
+  "name": "aiogoogle",
+  "package": "aiogoogle",
+  "version": "1.0.0",
+  "title": "مكتبة aiogoogle — مكتبة aiogoogle للغة APL للغة APL",
+  "description": "مكتبة aiogoogle للغة APL. كلمات عربية للغة APL تلف حزمة aiogoogle.",
+  "entry": "aiogoogle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiogoogle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiogoogle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiogoogle"
+}
