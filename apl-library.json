@@ -3,7 +3,7 @@
  "package": "aiogoogle",
  "version": "1.0.1",
  "title": "مكتبة aiogoogle للغة APL",
- "description": "مكتبة aiogoogle للغة APL. كلمات عربية للغة APL تلف حزمة aiogoogle.",
+ "description": "عميل غير متزامن لواجهات Google بأسماء عربية: مفاتيح الوصول وحسابات الخدمة وبيانات المستخدم.",
  "entry": "aiogoogle_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
